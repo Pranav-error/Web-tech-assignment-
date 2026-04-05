@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Q10 – Customer Information Form</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      background: linear-gradient(135deg, #1a1a2e, #0f3460);
+      font-family: Arial, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0;
+      padding: 30px;
+    }
+    .form-box {
+      background: white;
+      border-radius: 14px;
+      padding: 36px 44px;
+      width: 100%;
+      max-width: 580px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+    }
+    h2 {
+      text-align: center;
+      color: #0f3460;
+      margin: 0 0 28px 0;
+      font-size: 1.5em;
+      border-bottom: 3px solid #e94560;
+      padding-bottom: 12px;
+    }
+    .form-group {
+      margin-bottom: 18px;
+    }
+    label {
+      display: block;
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 6px;
+      font-size: 0.92em;
+    }
+    input[type="text"],
+    textarea,
+    select {
+      width: 100%;
+      padding: 9px 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 0.95em;
+      color: #333;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    input[type="text"]:focus,
+    textarea:focus,
+    select:focus {
+      border-color: #0f3460;
+    }
+    textarea { resize: vertical; min-height: 80px; }
+    .radio-group, .checkbox-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 4px;
+    }
+    .radio-group label,
+    .checkbox-group label {
+      font-weight: normal;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+    }
+    .btn-row {
+      display: flex;
+      gap: 16px;
+      margin-top: 28px;
+      justify-content: center;
+    }
+    button {
+      padding: 10px 36px;
+      font-size: 1em;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .btn-submit {
+      background: #0f3460;
+      color: white;
+    }
+    .btn-submit:hover { background: #1a4a8a; }
+    .btn-clear {
+      background: #e94560;
+      color: white;
+    }
+    .btn-clear:hover { background: #c73652; }
+  </style>
+</head>
+<body>
+  <div class="form-box">
+    <h2>Customer Information</h2>
+    <form id="customerForm">
+
+      <div class="form-group">
+        <label for="custName">Customer Name</label>
+        <input type="text" id="custName" name="custName" placeholder="Enter full name" />
+      </div>
+
+      <div class="form-group">
+        <label for="custAddress">Address</label>
+        <textarea id="custAddress" name="custAddress" placeholder="Enter full address"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>Gender</label>
+        <div class="radio-group">
+          <label><input type="radio" name="gender" value="male" /> Male</label>
+          <label><input type="radio" name="gender" value="female" /> Female</label>
+          <label><input type="radio" name="gender" value="other" /> Other</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Languages Known</label>
+        <div class="checkbox-group">
+          <label><input type="checkbox" name="lang" value="english" /> English</label>
+          <label><input type="checkbox" name="lang" value="hindi" /> Hindi</label>
+          <label><input type="checkbox" name="lang" value="marathi" /> Marathi</label>
+          <label><input type="checkbox" name="lang" value="kannada" /> Kannada</label>
+          <label><input type="checkbox" name="lang" value="tamil" /> Tamil</label>
+          <label><input type="checkbox" name="lang" value="telugu" /> Telugu</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="custCity">City</label>
+        <select id="custCity" name="custCity">
+          <option value="">-- Select City --</option>
+          <option value="mumbai">Mumbai</option>
+          <option value="delhi">Delhi</option>
+          <option value="bangalore">Bangalore</option>
+          <option value="pune">Pune</option>
+          <option value="chennai">Chennai</option>
+          <option value="hyderabad">Hyderabad</option>
+          <option value="kolkata">Kolkata</option>
+          <option value="ahmedabad">Ahmedabad</option>
+        </select>
+      </div>
+
+      <div class="btn-row">
+        <button type="submit" class="btn-submit">Submit</button>
+        <button type="reset" class="btn-clear">Clear</button>
+      </div>
+
+    </form>
+  </div>
+</body>
+</html>

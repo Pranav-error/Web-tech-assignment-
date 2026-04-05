@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Q11 – SELECT and TEXTAREA Tags</title>
+  <style>
+    body {
+      background: #f0f4ff;
+      font-family: Arial, sans-serif;
+      padding: 30px;
+      color: #333;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    h1 { color: #0f3460; text-align: center; border-bottom: 3px solid #e94560; padding-bottom: 12px; }
+    .section {
+      background: white;
+      border-radius: 10px;
+      padding: 26px 30px;
+      margin-bottom: 30px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .section h2 { color: #e94560; margin-top: 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 0.9em;
+    }
+    th {
+      background: #0f3460;
+      color: white;
+      padding: 8px 12px;
+      text-align: left;
+    }
+    td { padding: 8px 12px; border-bottom: 1px solid #ddd; vertical-align: top; }
+    tr:hover td { background: #f5f7ff; }
+    .code-block {
+      background: #1a1a2e;
+      color: #a8ffce;
+      font-family: monospace;
+      font-size: 0.9em;
+      padding: 16px 20px;
+      border-radius: 6px;
+      white-space: pre;
+      overflow-x: auto;
+      margin: 14px 0;
+    }
+    .demo-box {
+      background: #e8f0fe;
+      border-radius: 6px;
+      padding: 16px 20px;
+      margin-top: 14px;
+    }
+    .demo-box label { font-weight: bold; color: #0f3460; margin-right: 10px; }
+    select, textarea { font-size: 0.95em; padding: 6px; border: 1px solid #aaa; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Q11 – HTML Form Tags: SELECT &amp; TEXTAREA</h1>
+
+  <!-- SELECT -->
+  <div class="section">
+    <h2>1) &lt;SELECT&gt; Tag</h2>
+    <p>The <code>&lt;SELECT&gt;</code> tag creates a drop-down (or multi-select) list. It must contain one or more <code>&lt;OPTION&gt;</code> elements.</p>
+
+    <h3>Common Attributes</h3>
+    <table>
+      <tr><th>Attribute</th><th>Description</th><th>Example</th></tr>
+      <tr><td><code>name</code></td><td>Name sent to server on form submission</td><td><code>name="country"</code></td></tr>
+      <tr><td><code>id</code></td><td>Unique identifier for scripting/label linking</td><td><code>id="countryList"</code></td></tr>
+      <tr><td><code>size</code></td><td>Number of visible options (default 1 = dropdown)</td><td><code>size="4"</code></td></tr>
+      <tr><td><code>multiple</code></td><td>Allows selecting multiple options (hold Ctrl/Cmd)</td><td><code>multiple</code></td></tr>
+      <tr><td><code>disabled</code></td><td>Disables the control</td><td><code>disabled</code></td></tr>
+      <tr><td><code>required</code></td><td>Marks the field as mandatory</td><td><code>required</code></td></tr>
+    </table>
+    <h3>Attributes of &lt;OPTION&gt;</h3>
+    <table>
+      <tr><th>Attribute</th><th>Description</th></tr>
+      <tr><td><code>value</code></td><td>Data value sent to the server</td></tr>
+      <tr><td><code>selected</code></td><td>Pre-selects this option</td></tr>
+      <tr><td><code>disabled</code></td><td>Greys out this option</td></tr>
+    </table>
+
+    <h3>Example Code</h3>
+    <div class="code-block">&lt;select name="city" id="city" size="1"&gt;
+  &lt;option value=""&gt;-- Choose a City --&lt;/option&gt;
+  &lt;option value="mum" selected&gt;Mumbai&lt;/option&gt;
+  &lt;option value="del"&gt;Delhi&lt;/option&gt;
+  &lt;option value="ban"&gt;Bangalore&lt;/option&gt;
+&lt;/select&gt;</div>
+
+    <div class="demo-box">
+      <label>Live Demo:</label>
+      <select name="city" id="city">
+        <option value="">-- Choose a City --</option>
+        <option value="mum" selected>Mumbai</option>
+        <option value="del">Delhi</option>
+        <option value="ban">Bangalore</option>
+        <option value="che">Chennai</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- TEXTAREA -->
+  <div class="section">
+    <h2>2) &lt;TEXTAREA&gt; Tag</h2>
+    <p>The <code>&lt;TEXTAREA&gt;</code> tag defines a multi-line text input field. Unlike <code>&lt;input type="text"&gt;</code>, it can hold multiple lines of text and is resizable by the user.</p>
+
+    <h3>Common Attributes</h3>
+    <table>
+      <tr><th>Attribute</th><th>Description</th><th>Example</th></tr>
+      <tr><td><code>name</code></td><td>Name for form submission</td><td><code>name="comments"</code></td></tr>
+      <tr><td><code>id</code></td><td>Unique identifier</td><td><code>id="comments"</code></td></tr>
+      <tr><td><code>rows</code></td><td>Visible number of text lines (height)</td><td><code>rows="5"</code></td></tr>
+      <tr><td><code>cols</code></td><td>Visible width in average character widths</td><td><code>cols="40"</code></td></tr>
+      <tr><td><code>placeholder</code></td><td>Hint text shown when empty</td><td><code>placeholder="Enter text..."</code></td></tr>
+      <tr><td><code>maxlength</code></td><td>Maximum number of characters allowed</td><td><code>maxlength="500"</code></td></tr>
+      <tr><td><code>readonly</code></td><td>User cannot modify the content</td><td><code>readonly</code></td></tr>
+      <tr><td><code>disabled</code></td><td>Disables the control entirely</td><td><code>disabled</code></td></tr>
+      <tr><td><code>required</code></td><td>Marks field as mandatory</td><td><code>required</code></td></tr>
+      <tr><td><code>wrap</code></td><td>Controls text wrapping: <code>soft</code> (default) or <code>hard</code></td><td><code>wrap="hard"</code></td></tr>
+    </table>
+
+    <h3>Example Code</h3>
+    <div class="code-block">&lt;textarea name="feedback" id="feedback"
+          rows="4" cols="40"
+          placeholder="Enter your feedback here..."
+          maxlength="300"&gt;
+&lt;/textarea&gt;</div>
+
+    <div class="demo-box">
+      <label>Live Demo:</label><br><br>
+      <textarea name="feedback" id="feedback" rows="4" cols="45"
+                placeholder="Enter your feedback here..." maxlength="300"></textarea>
+    </div>
+  </div>
+
+</body>
+</html>

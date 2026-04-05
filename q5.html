@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Q5 – Course-wise Subject Table</title>
+  <style>
+    body {
+      background: #f0f4ff;
+      font-family: Arial, sans-serif;
+      padding: 30px;
+      color: #333;
+    }
+    h2 {
+      text-align: center;
+      color: #0f3460;
+      margin-bottom: 20px;
+    }
+    table {
+      border-collapse: collapse;
+      margin: 0 auto;
+      min-width: 700px;
+      background: white;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+    }
+    th, td {
+      border: 1px solid #333;
+      padding: 8px 12px;
+      text-align: center;
+      font-size: 0.9em;
+    }
+    thead tr th {
+      background: #0f3460;
+      color: white;
+    }
+    .sub-head th {
+      background: #1a4a8a;
+      color: #dce8ff;
+      font-size: 0.82em;
+    }
+    .sr-cell {
+      background: #e8f0fe;
+      font-weight: bold;
+      font-size: 1.1em;
+    }
+    .course-cell {
+      background: #e8f0fe;
+      font-weight: bold;
+    }
+    tr:hover { background: #f7f9ff; }
+    .title-row th {
+      background: #e94560;
+      color: white;
+      font-size: 1.05em;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Q5 – List of Course-wise Subjects</h2>
+  <table>
+    <!-- Title row -->
+    <tr class="title-row">
+      <th colspan="8">List of Course-wise Subjects</th>
+    </tr>
+
+    <!-- Header row 1 -->
+    <thead>
+      <tr>
+        <th rowspan="2">Sr. No.</th>
+        <th rowspan="2">Course</th>
+        <th rowspan="2">Subject</th>
+        <th colspan="2">Theory</th>
+        <th colspan="2">Practical</th>
+        <th rowspan="2">Category</th>
+      </tr>
+      <!-- Header row 2 (sub-headers for marks) -->
+      <tr class="sub-head">
+        <th>Internal</th>
+        <th>External</th>
+        <th>Internal</th>
+        <th>External</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <!-- MBA -->
+      <tr>
+        <td rowspan="4" class="sr-cell">1</td>
+        <td rowspan="4" class="course-cell">MBA</td>
+        <td>Management Accounting</td>
+        <td>30</td><td>70</td><td>–</td><td>&#10003;</td>
+        <td>Theory</td>
+      </tr>
+      <tr>
+        <td>Information Technology</td>
+        <td>30</td><td>70</td><td>–</td><td>&#10003;</td>
+        <td>T and P</td>
+      </tr>
+      <tr>
+        <td>Basics of Marketing</td>
+        <td>30</td><td>70</td><td>–</td><td>&#10003;</td>
+        <td>Theory</td>
+      </tr>
+      <tr>
+        <td>E-Commerce</td>
+        <td>50</td><td>–</td><td>&#10003;</td><td>–</td>
+        <td>Theory</td>
+      </tr>
+
+      <!-- MCM -->
+      <tr>
+        <td rowspan="6" class="sr-cell">2</td>
+        <td rowspan="6" class="course-cell">MCM</td>
+        <td>Visual Basic</td>
+        <td>30</td><td>70</td><td>–</td><td>&#10003;</td>
+        <td>T and P</td>
+      </tr>
+      <tr>
+        <td>Internet Technology</td>
+        <td>30</td><td>70</td><td>–</td><td>&#10003;</td>
+        <td>T and P</td>
+      </tr>
+      <tr>
+        <td>Network Technology</td>
+        <td>30</td><td>70</td><td>–</td><td>&#10003;</td>
+        <td>Theory</td>
+      </tr>
+      <tr>
+        <td>VB.Net</td>
+        <td>30</td><td>70</td><td>–</td><td>&#10003;</td>
+        <td>T and P</td>
+      </tr>
+      <tr>
+        <td>Linux</td>
+        <td>30</td><td>70</td><td>–</td><td>&#10003;</td>
+        <td>T and P</td>
+      </tr>
+      <tr>
+        <td>ISA</td>
+        <td>50</td><td>–</td><td>&#10003;</td><td>–</td>
+        <td>Theory</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>

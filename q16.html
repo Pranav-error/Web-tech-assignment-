@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Q16 – CSS Styles for Table and Paragraphs</title>
+
+  <!-- External CSS for table styles -->
+  <link rel="stylesheet" href="styles/q16_table.css" />
+
+  <!-- Internal/inline styles for paragraphs only -->
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f4ff;
+      padding: 30px;
+      max-width: 800px;
+      margin: 0 auto;
+      color: #333;
+    }
+    h1 {
+      color: #0f3460;
+      text-align: center;
+      border-bottom: 3px solid #e94560;
+      padding-bottom: 12px;
+    }
+    h2 { color: #0f3460; margin-top: 30px; }
+    .note {
+      font-size: 0.82em;
+      color: #888;
+      margin-bottom: 6px;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <h1>Q16 – External and Inline CSS Styles</h1>
+
+  <!-- Table section: styles come from q16_table.css -->
+  <h2>Student Marks Table</h2>
+  <p class="note">Table styles are loaded from external file: <code>styles/q16_table.css</code></p>
+  <table>
+    <thead>
+      <tr>
+        <th>Sr. No.</th>
+        <th>Student Name</th>
+        <th>Subject</th>
+        <th>Marks Obtained</th>
+        <th>Grade</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>Amit Sharma</td>
+        <td>Web Technology</td>
+        <td>88</td>
+        <td>A</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Priya Verma</td>
+        <td>Web Technology</td>
+        <td>76</td>
+        <td>B+</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Ravi Kumar</td>
+        <td>Web Technology</td>
+        <td>92</td>
+        <td>A+</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Sunita Joshi</td>
+        <td>Web Technology</td>
+        <td>65</td>
+        <td>B</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>Kiran Desai</td>
+        <td>Web Technology</td>
+        <td>54</td>
+        <td>C</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="5">Total Students: 5 &nbsp;|&nbsp; Class Average: 75 Marks</td>
+      </tr>
+    </tfoot>
+  </table>
+
+  <!-- Paragraph 1: inline style -->
+  <h2>About Web Technology</h2>
+  <p class="note">Paragraph styles are defined inline in this file using &lt;style&gt; tag.</p>
+  <p style="
+    background-color: #fffde7;
+    color: #4a3200;
+    border-left: 5px solid #f0c040;
+    padding: 16px 20px;
+    border-radius: 6px;
+    font-size: 1.0em;
+    line-height: 1.8;
+    font-family: Georgia, serif;
+  ">
+    <strong>Web Technology</strong> refers to the means by which computers communicate with each other using markup languages and multimedia packages. It encompasses everything from creating web pages with <em>HTML</em> and styling them with <em>CSS</em>, to making them dynamic with <em>JavaScript</em>, and powering them with server-side languages like PHP, Node.js, or Python. A thorough understanding of web technologies is essential for any modern software developer.
+  </p>
+
+  <!-- Paragraph 2: inline style (different style) -->
+  <h2>Importance of CSS</h2>
+  <p style="
+    background-color: #e8f5e9;
+    color: #1b5e20;
+    border: 2px dashed #27ae60;
+    padding: 16px 20px;
+    border-radius: 6px;
+    font-size: 1.0em;
+    line-height: 1.8;
+    font-family: Verdana, sans-serif;
+  ">
+    <strong>CSS (Cascading Style Sheets)</strong> is the cornerstone of visual web design. It allows developers to separate content (HTML) from presentation (styles), making websites easier to maintain and update. CSS enables features like responsive layouts, animations, custom fonts, and consistent theming across hundreds of pages — all from a single stylesheet file. CSS3 introduced powerful new capabilities such as flexbox, grid, transitions, and media queries.
+  </p>
+
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Q7 – HTML Text Formatting Tags</title>
+  <style>
+    body {
+      background: #1a1a2e;
+      color: #eee;
+      font-family: Arial, sans-serif;
+      padding: 30px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    h1 { color: #e94560; text-align: center; margin-bottom: 30px; }
+    .card {
+      background: #16213e;
+      border: 1px solid #0f3460;
+      border-radius: 10px;
+      padding: 22px 28px;
+      margin-bottom: 22px;
+    }
+    .card h3 {
+      color: #f0c040;
+      margin: 0 0 10px 0;
+      font-size: 1.05em;
+    }
+    .card p { margin: 6px 0; color: #a8b2d8; line-height: 1.7; }
+    .tag { color: #56ccf2; font-family: monospace; font-size: 0.95em; }
+    .demo {
+      background: #0f3460;
+      border-radius: 6px;
+      padding: 12px 16px;
+      margin-top: 12px;
+      font-size: 1.05em;
+      line-height: 2;
+    }
+    .label { color: #a8b2d8; font-size: 0.8em; font-family: monospace; }
+  </style>
+</head>
+<body>
+  <h1>Q7 – HTML Text Formatting Tags</h1>
+
+  <!-- a) Superscript -->
+  <div class="card">
+    <h3>a) Superscript &nbsp;<span class="tag">&lt;sup&gt; ... &lt;/sup&gt;</span></h3>
+    <p>The <span class="tag">&lt;sup&gt;</span> tag renders text slightly above the normal line, in a smaller font. Commonly used for exponents, footnotes, and mathematical powers.</p>
+    <div class="demo">
+      <span class="label">Code: </span><span class="tag">E = mc&lt;sup&gt;2&lt;/sup&gt;</span><br>
+      <span class="label">Output: </span>E = mc<sup>2</sup> &nbsp;&nbsp;&nbsp;
+      x<sup>3</sup> + y<sup>2</sup> = z &nbsp;&nbsp;&nbsp;
+      H<sub>2</sub>O<sup>2</sup>
+    </div>
+  </div>
+
+  <!-- b) Subscript -->
+  <div class="card">
+    <h3>b) Subscript &nbsp;<span class="tag">&lt;sub&gt; ... &lt;/sub&gt;</span></h3>
+    <p>The <span class="tag">&lt;sub&gt;</span> tag renders text slightly below the normal line, in a smaller font. Widely used in chemical formulas and mathematical notation.</p>
+    <div class="demo">
+      <span class="label">Code: </span><span class="tag">H&lt;sub&gt;2&lt;/sub&gt;O</span><br>
+      <span class="label">Output: </span>H<sub>2</sub>O &nbsp;&nbsp;&nbsp;
+      CO<sub>2</sub> &nbsp;&nbsp;&nbsp;
+      C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>
+    </div>
+  </div>
+
+  <!-- c) Strike-through -->
+  <div class="card">
+    <h3>c) Strikethrough &nbsp;<span class="tag">&lt;s&gt; ... &lt;/s&gt;</span> or <span class="tag">&lt;del&gt; ... &lt;/del&gt;</span></h3>
+    <p>Renders text with a horizontal line through it. <span class="tag">&lt;s&gt;</span> indicates information that is no longer accurate; <span class="tag">&lt;del&gt;</span> indicates deleted content (also shows in diffs).</p>
+    <div class="demo">
+      <span class="label">Code: </span><span class="tag">&lt;s&gt;Original Price: &#8377;5000&lt;/s&gt; Sale: &#8377;3500</span><br>
+      <span class="label">Output: </span><s>Original Price: &#8377;5000</s> &nbsp; Sale: &#8377;3500
+    </div>
+  </div>
+
+  <!-- d) Super Bold -->
+  <div class="card">
+    <h3>d) Super Bold &nbsp;<span class="tag">&lt;strong&gt; ... &lt;/strong&gt;</span></h3>
+    <p>The <span class="tag">&lt;strong&gt;</span> tag renders text in bold with semantic emphasis (important content). It differs from <span class="tag">&lt;b&gt;</span> in that it carries semantic meaning, affecting screen readers and SEO.</p>
+    <div class="demo">
+      <span class="label">Code: </span><span class="tag">&lt;strong&gt;WARNING: Do not delete system files.&lt;/strong&gt;</span><br>
+      <span class="label">Output: </span><strong>WARNING: Do not delete system files.</strong>
+    </div>
+  </div>
+
+  <!-- e) Underline (other than <U>) -->
+  <div class="card">
+    <h3>e) Underline &nbsp;<span class="tag">&lt;ins&gt; ... &lt;/ins&gt;</span></h3>
+    <p>The <span class="tag">&lt;ins&gt;</span> tag marks inserted text and browsers render it underlined by default. It is the semantic alternative to <span class="tag">&lt;u&gt;</span>, representing content that has been added to a document.</p>
+    <div class="demo">
+      <span class="label">Code: </span><span class="tag">&lt;ins&gt;This text has been added to the document.&lt;/ins&gt;</span><br>
+      <span class="label">Output: </span><ins>This text has been added to the document.</ins>
+    </div>
+  </div>
+
+</body>
+</html>

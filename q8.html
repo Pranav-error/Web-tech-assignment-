@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Q8 – March 2008 Calendar</title>
+  <style>
+    body {
+      background: #1a1a2e;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 40px 20px;
+    }
+    h2 {
+      color: #f0c040;
+      font-size: 1.6em;
+      margin-bottom: 6px;
+    }
+    .legend {
+      display: flex;
+      gap: 24px;
+      margin-bottom: 20px;
+    }
+    .legend span {
+      font-size: 0.88em;
+      padding: 4px 12px;
+      border-radius: 4px;
+      font-weight: bold;
+    }
+    .legend .l-sun   { background: #e94560; color: white; }
+    .legend .l-holi  { background: #3498db; color: white; }
+    .legend .l-rest  { background: #27ae60; color: white; }
+
+    table {
+      border-collapse: collapse;
+      background: #16213e;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    }
+    th {
+      background: #0f3460;
+      color: white;
+      padding: 12px 18px;
+      font-size: 0.95em;
+      text-align: center;
+    }
+    td {
+      width: 70px;
+      height: 60px;
+      text-align: center;
+      vertical-align: middle;
+      border: 1px solid #0f3460;
+      font-size: 1.1em;
+      font-weight: bold;
+    }
+    td.empty { background: #12192e; }
+    td.sunday   { background: #e94560; color: white; }
+    td.holiday  { background: #3498db; color: white; }
+    td.normal   { background: #27ae60; color: white; }
+    td .note {
+      display: block;
+      font-size: 0.55em;
+      font-weight: normal;
+      margin-top: 2px;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>March 2008</h2>
+
+  <div class="legend">
+    <span class="l-sun">Sunday</span>
+    <span class="l-holi">Holiday (Non-Sunday)</span>
+    <span class="l-rest">Regular Day</span>
+  </div>
+
+  <table>
+    <tr>
+      <th>Sun</th>
+      <th>Mon</th>
+      <th>Tue</th>
+      <th>Wed</th>
+      <th>Thu</th>
+      <th>Fri</th>
+      <th>Sat</th>
+    </tr>
+    <!-- Week 1: March starts on Saturday -->
+    <tr>
+      <td class="empty"></td>
+      <td class="empty"></td>
+      <td class="empty"></td>
+      <td class="empty"></td>
+      <td class="empty"></td>
+      <td class="empty"></td>
+      <td class="normal">1</td>
+    </tr>
+    <!-- Week 2 -->
+    <tr>
+      <td class="sunday">2</td>
+      <td class="normal">3</td>
+      <td class="normal">4</td>
+      <td class="normal">5</td>
+      <td class="normal">6</td>
+      <td class="normal">7</td>
+      <td class="normal">8</td>
+    </tr>
+    <!-- Week 3 -->
+    <tr>
+      <td class="sunday">9</td>
+      <td class="normal">10</td>
+      <td class="normal">11</td>
+      <td class="normal">12</td>
+      <td class="normal">13</td>
+      <td class="normal">14</td>
+      <td class="normal">15</td>
+    </tr>
+    <!-- Week 4 -->
+    <tr>
+      <td class="sunday">16</td>
+      <td class="normal">17</td>
+      <td class="normal">18</td>
+      <td class="normal">19</td>
+      <td class="normal">20</td>
+      <td class="holiday">21<span class="note">Holi / Good Friday</span></td>
+      <td class="normal">22</td>
+    </tr>
+    <!-- Week 5 -->
+    <tr>
+      <td class="sunday">23<span class="note">Easter</span></td>
+      <td class="normal">24</td>
+      <td class="normal">25</td>
+      <td class="normal">26</td>
+      <td class="normal">27</td>
+      <td class="normal">28</td>
+      <td class="normal">29</td>
+    </tr>
+    <!-- Week 6 -->
+    <tr>
+      <td class="sunday">30</td>
+      <td class="normal">31</td>
+      <td class="empty"></td>
+      <td class="empty"></td>
+      <td class="empty"></td>
+      <td class="empty"></td>
+      <td class="empty"></td>
+    </tr>
+  </table>
+
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Q13 – Print Other Characters</title>
+  <style>
+    body {
+      background: #1a1a2e;
+      font-family: Arial, sans-serif;
+      color: #eee;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 40px 20px;
+    }
+    h2 {
+      color: #f0c040;
+      font-size: 1.6em;
+      margin-bottom: 24px;
+    }
+    table {
+      border-collapse: collapse;
+      background: #16213e;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+      min-width: 500px;
+    }
+    thead tr th {
+      background: #0f3460;
+      color: white;
+      padding: 12px 24px;
+      font-size: 1em;
+      text-align: center;
+    }
+    tbody tr td {
+      padding: 14px 24px;
+      text-align: center;
+      border-bottom: 1px solid #0f3460;
+      font-size: 1.1em;
+    }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover td { background: #0f3460; }
+    .sym-col {
+      color: #e94560;
+      font-size: 1.4em;
+      font-weight: bold;
+    }
+    .entity-col {
+      font-family: monospace;
+      color: #56ccf2;
+      font-size: 0.9em;
+    }
+    .desc-col { color: #a8b2d8; }
+    .space-demo {
+      background: #0f3460;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 0.85em;
+      color: #f0c040;
+    }
+  </style>
+</head>
+<body>
+  <h2>Print Other Characters</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>SYMBOL</th>
+        <th>DESCRIPTION</th>
+        <th>HTML Entity</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="sym-col">&quot;</td>
+        <td class="desc-col">Quotation Mark</td>
+        <td class="entity-col">&amp;quot;</td>
+      </tr>
+      <tr>
+        <td class="sym-col">&amp;</td>
+        <td class="desc-col">Ampersand Sign</td>
+        <td class="entity-col">&amp;amp;</td>
+      </tr>
+      <tr>
+        <td class="sym-col">&lt;</td>
+        <td class="desc-col">Less Than Sign</td>
+        <td class="entity-col">&amp;lt;</td>
+      </tr>
+      <tr>
+        <td class="sym-col">&gt;</td>
+        <td class="desc-col">Greater Than Sign</td>
+        <td class="entity-col">&amp;gt;</td>
+      </tr>
+      <tr>
+        <td class="sym-col">&copy;</td>
+        <td class="desc-col">Copyright Symbol</td>
+        <td class="entity-col">&amp;copy;</td>
+      </tr>
+      <tr>
+        <td class="sym-col">&reg;</td>
+        <td class="desc-col">Registered Symbol</td>
+        <td class="entity-col">&amp;reg;</td>
+      </tr>
+      <tr>
+        <td class="sym-col">
+          <span class="space-demo">A&nbsp;blank&nbsp;space</span>
+        </td>
+        <td class="desc-col">Non-breaking One Space</td>
+        <td class="entity-col">&amp;nbsp;</td>
+      </tr>
+    </tbody>
+  </table>
+
+</body>
+</html>
